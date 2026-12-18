@@ -1,0 +1,16 @@
+{
+  "name": "orbit402",
+  "version": "0.1.0",
+  "description": "Pay-per-call API gateway for AI agents on Stellar: HTTP 402 invoices settled with path payments (agent pays XLM, merchant receives a USD stable asset), sponsored-reserve onboarding, replay-proof Horizon verification.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node --test",
+    "start": "node src/server-main.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
